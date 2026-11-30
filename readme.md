@@ -1,6 +1,6 @@
 # Cross-Species Proximal Tubule Failed-Repair Dynamics and Sparse Optimal Control
 
-**Author:**Fatemeh Nazari,** Zahra Jafarisavari
+**Authors:** Fatemeh Nazari, Zahra Jafarisavari
 
 This repository contains a five-stage computational pipeline analyzing kidney proximal tubule (PT) failed-repair (FR) dynamics across human Kidney Precision Medicine Project (KPMP) single-nucleus RNA-seq data and a mouse ischemia-reperfusion injury (IRI) time-course dataset. The workflow integrates cross-species latent manifold alignment, external human perturbation validation, and physiologically bounded sparse optimal control over transcription factor (TF) regulators.
 
