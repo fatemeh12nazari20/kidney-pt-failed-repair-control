@@ -1,0 +1,6 @@
+experiment,TF,n_ctrl,n_trt,ctrl_cols,trt_cols,cos_raw_30D,cos_loo_meanshift_baseline,cos_full_meanshift_baseline,cos_systema_centered_full,cos_systema_centered_loo
+GSE226439_HNF4A_KO,HNF4A,6,6,"sample.an1_1,sample.an1_2,sample.an1_3,sample.an1_4,sample.an1_5,sample.an1_6","sample.2g4_1,sample.2g4_2,sample.2g4_3,sample.2g4_4,sample.2g4_5,sample.2g4_6",0.5519883379104141,-0.02301898050903569,0.5431399199080578,0.613971083437449,0.6139710835159387
+GSE220222_siNFAT5,NFAT5,3,3,"sample.nt1,sample.nt2,sample.nt3","sample.nf1,sample.nf2,sample.nf3",0.5208199142983253,0.19985166862623613,0.57453454187566,0.5064190461158821,0.5064190462173285
+GSE220222_siPPARA,PPARA,3,3,"sample.nt1,sample.nt2,sample.nt3","sample.pp1,sample.pp2,sample.pp3",0.8457237157197766,0.1458996468285086,0.6370426025434535,0.7021870884222581,0.7021870885161815
+GSE220222_siHIVEP2,HIVEP2,3,3,"sample.nt1,sample.nt2,sample.nt3","sample.hiv1,sample.hiv2,sample.hiv3",0.8302922272136343,0.07980578496657922,0.39125047919116296,0.8177021625978208,0.8177021628005197
+GSE220222_siCREB5,CREB5,3,3,"sample.nt1,sample.nt2,sample.nt3","sample.cr1,sample.cr2,sample.cr3",0.14516077101670508,-0.14095178440195844,0.016770991873781158,0.5792424025582917,0.5792424027747637

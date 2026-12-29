@@ -1,0 +1,2 @@
+n_total_biological_animals,n_animals_control_PTS1_S2_S3,n_animals_NewPT2,n_animals_contributing_both_states,animals_contributing_both_states,n_nuclei_control_PTS1_S2_S3,n_nuclei_NewPT2,n_nuclei_NewPT2_in_control_mice,oof_cell_roc_auc,animal_by_state_mean_logit_separation_auc
+18,3,18,3,"Control__1,Control__2,Control__3",10793,3816,54,0.9972399175177793,1.0
